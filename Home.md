@@ -1,2 +1,2 @@
 # Introduction
-Welcome to the Emerald SMP Wiki page! Here, you can find useful commands, previous updates, and more from our mc server.
+This is the place where players can learn everything about the server. Here, you’ll find helpful commands, past updates, server guides, and clear information about how things work on Emerald SMP. Whether you’re new or returning, this wiki will help you understand features, gameplay rules, shops, ranks, and other important parts of the world. More pages will be added as the server grows, so check back often!
