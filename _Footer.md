@@ -1,0 +1,1 @@
+If you have any questions about our server, please join our discord server here: discord.gg/s3b53pRFb2
