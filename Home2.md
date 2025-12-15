@@ -1,3 +1,5 @@
+# Player Permissions
+
 ###### This page lists the permissions used across our server for players, exclusive members, developers, admins, and beta testers. Most of the advanced permissions are kept hidden so regular members can’t see or modify them. This helps protect important systems, prevents cheating or exploits, and keeps the server running smoothly. The chart below explains what each permission does without revealing anything that could affect server security.
 
 ### Member Permissions
